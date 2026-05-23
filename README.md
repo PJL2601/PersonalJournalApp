@@ -1,7 +1,7 @@
 # Personal Journal Application
 
 **Developers:**  
-- Patel, Pranjal Rakesh
+- Patel, Pranjal Rakeshbhai
 
 ## Introduction
 The **Personal Journal Application** is a desktop-based journaling tool developed using Python. It provides a secure, user-friendly platform for writing, managing, and searching journal entries. The application incorporates a clean graphical user interface (GUI), robust SQLite data storage, and secure user authentication mechanisms.
